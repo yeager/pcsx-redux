@@ -153,22 +153,22 @@ msgstr "Minnesallokeringsspårare"
 msgid "Allocator tracker return"
 msgstr "Retur från allokeringsspåraren"
 
-#: src/core/cdrom.cc:2351
+#: src/core/cdrom.cc:2373
 #, c-format
 msgid "CD-ROM Label: %.32s\n"
 msgstr "CD-ROM-etikett: %.32s\n"
 
-#: src/core/cdrom.cc:2352
+#: src/core/cdrom.cc:2374
 #, c-format
 msgid "CD-ROM ID: %.9s\n"
 msgstr "CD-ROM-ID: %.9s\n"
 
-#: src/core/cdrom.cc:2353
+#: src/core/cdrom.cc:2375
 #, c-format
 msgid "CD-ROM EXE Name: %.255s\n"
 msgstr "CD-ROM-EXE-namn: %.255s\n"
 
-#: src/core/cdrom.cc:2356
+#: src/core/cdrom.cc:2378
 #, c-format
 msgid ""
 "%.9s is LibCrypt protected and no SBI file was loaded. Put its "
